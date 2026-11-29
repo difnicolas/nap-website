@@ -622,4 +622,10 @@ window.I18N.ko = {
   /* ---------- added by tools/sync-i18n.py ---------- */
   "king.137": "Standard practice",
 
+  /* ---------- added by tools/sync-i18n.py ---------- */
+  "v16.body": "Do not send scouts to the city of any player in a NAP alliance. A scout report is the first step towards a hit, and members should never have to wonder whether one is coming. Scouting is a violation on its own, even if no attack follows.",
+  "v16.t0": "<strong>Demotion to R1</strong>.",
+  "v16.t1": "An <strong>Indolence Trial</strong> of one day, for the second attempt and every one after it.",
+  "v16.title": "Scouting a NAP member's Town Center",
+
 };
