@@ -12,7 +12,7 @@ const SITE = {
   // Who maintains this page.
   maintainer: "Kingdom 1886 NAP Council",
   // Change this whenever you update the alliance list below.
-  lastUpdated: "31 October 2026",
+  lastUpdated: "28 December 2026",
 };
 
 /* --------------------------------------------------------------------------
@@ -105,18 +105,15 @@ const ALLIANCES = [
     ],
   },
   {
-    tag: "KTA",
-    name: "KillThemAll",
-    r5: "Whiteout",
+    tag: "FTA",
+    name: "First To Ascend",
+    r5: "E M B L U E",
     bear: ["14:15", "23:00"],
-    farm:    { tag: "KTa", name: "", r5: "" },
+    farm:    { tag: "F86", name: "", r5: "" },
     academy: null,
     note: "",
     decree: [
-      "Bear Trap (1) 14:00 UTC",
-      "Bear Trap (2) 23:00 UTC",
-      "",
-      "Com and Join us!",
+      "FTA stands for unity, loyalty and mutual respect. We support one another, act as one team and work together to strengthen our alliance and Kingdom 1886. Every member matters, and the good of the alliance comes before individual ambitions. United, we are stronger!",
     ],
   },
   {
