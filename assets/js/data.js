@@ -105,11 +105,11 @@ const ALLIANCES = [
     ],
   },
   {
-    tag: "FTA",
+    tag: "F86",
     name: "First To Ascend",
     r5: "E M B L U E",
     bear: ["14:15", "23:00"],
-    farm:    { tag: "F86", name: "", r5: "" },
+    farm:    { tag: "KTa", name: "", r5: "" },
     academy: null,
     note: "",
     decree: [
